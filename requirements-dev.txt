@@ -1,0 +1,5 @@
+# Optional development dependencies (pinned with license info)
+# pytest (MIT License): https://pypi.org/project/pytest/
+pytest==8.3.4
+# ruff (MIT License): https://pypi.org/project/ruff/
+ruff==0.8.4
