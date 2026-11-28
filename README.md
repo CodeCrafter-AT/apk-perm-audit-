@@ -1,4 +1,4 @@
-# apk-perm-audit
+
 
 A defensive Android security auditing CLI tool that inspects `.apk` archives and standalone `AndroidManifest.xml` files (both **Android Binary XML / AXML** and **plain XML**) to extract permissions, inspect components, assess risks using explicit rules, and generate actionable Terminal, JSON, and HTML reports.
 
